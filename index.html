@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-wrapper">
+      <section class="login-card">
+        <div class="brand">
+          <h1>Welcome Back</h1>
+          <p>Masuk untuk melanjutkan ke dashboard Anda.</p>
+        </div>
+
+        <form id="loginForm" class="login-form" action="#" method="post">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          />
+
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Minimal 8 karakter"
+            minlength="8"
+            required
+          />
+
+          <button type="submit">Masuk</button>
+          <p class="message" id="message"></p>
+        </form>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
